@@ -1,27 +1,24 @@
 class Solution {
+private:
+    int BS(vector<int>& nums, int low, int high, int target) {
+        if (low > high) return -1; 
+        
+        int mid = low + (high - low) / 2;
+        
+        if (nums[mid] == target) {
+            return mid;
+        }
+        else if (target > nums[mid]) { 
+            return BS(nums, mid + 1, high, target); 
+        }
+        
+        return BS(nums, low, mid - 1, target); 
+    }
+
 public:
     int search(vector<int>& nums, int target) {
-        
-        int left = 0;
-        int right = nums.size() - 1;
-
-        while(left <= right) {
-
-            int mid = left + (right - left) / 2;
-
-            if(nums[mid] == target) {
-                return mid;
-            }
-
-            else if(nums[mid] < target) {
-                left = mid + 1;
-            }
-
-            else {
-                right = mid - 1;
-            }
-        }
-
-        return -1;
+       
+        int n = static_cast<int>(nums.size());
+        return BS(nums, 0, n - 1, target);
     }
 };
