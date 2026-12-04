@@ -16,3 +16,15 @@ python-notes: notes while learning Python
 🛠️ Tools
 
 C++ · Python · Java · React · FastAPI · Git
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aaditya123hi/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+## Binary Search
+|  |
+| ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aaditya123hi/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+<!---LeetCode Topics End-->
