@@ -27,4 +27,12 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aaditya123hi/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/aaditya123hi/DSA/tree/master/3884-first-matching-character-from-both-ends) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/aaditya123hi/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
