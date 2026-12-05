@@ -34,5 +34,14 @@ C++ · Python · Java · React · FastAPI · Git
 ## String
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/aaditya123hi/DSA/tree/master/0415-add-strings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aaditya123hi/DSA/tree/master/3884-first-matching-character-from-both-ends) |
+## Math
+|  |
+| ------- |
+| [0415-add-strings](https://github.com/aaditya123hi/DSA/tree/master/0415-add-strings) |
+## Simulation
+|  |
+| ------- |
+| [0415-add-strings](https://github.com/aaditya123hi/DSA/tree/master/0415-add-strings) |
 <!---LeetCode Topics End-->
