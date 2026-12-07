@@ -23,10 +23,12 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aaditya123hi/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/aaditya123hi/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Binary Search
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aaditya123hi/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/aaditya123hi/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Two Pointers
 |  |
 | ------- |
