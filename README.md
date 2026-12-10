@@ -29,6 +29,7 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aaditya123hi/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0069-sqrtx](https://github.com/aaditya123hi/DSA/tree/master/0069-sqrtx) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/aaditya123hi/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1539-kth-missing-positive-number](https://github.com/aaditya123hi/DSA/tree/master/1539-kth-missing-positive-number) |
 ## Two Pointers
@@ -45,6 +46,7 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/aaditya123hi/DSA/tree/master/0012-integer-to-roman) |
+| [0069-sqrtx](https://github.com/aaditya123hi/DSA/tree/master/0069-sqrtx) |
 | [0415-add-strings](https://github.com/aaditya123hi/DSA/tree/master/0415-add-strings) |
 ## Simulation
 |  |
@@ -54,4 +56,8 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/aaditya123hi/DSA/tree/master/0012-integer-to-roman) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/aaditya123hi/DSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
