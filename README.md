@@ -25,6 +25,7 @@ C++ · Python · Java · React · FastAPI · Git
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aaditya123hi/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0875-koko-eating-bananas](https://github.com/aaditya123hi/DSA/tree/master/0875-koko-eating-bananas) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/aaditya123hi/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/aaditya123hi/DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/aaditya123hi/DSA/tree/master/1539-kth-missing-positive-number) |
 ## Binary Search
 |  |
@@ -33,6 +34,7 @@ C++ · Python · Java · React · FastAPI · Git
 | [0069-sqrtx](https://github.com/aaditya123hi/DSA/tree/master/0069-sqrtx) |
 | [0875-koko-eating-bananas](https://github.com/aaditya123hi/DSA/tree/master/0875-koko-eating-bananas) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/aaditya123hi/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/aaditya123hi/DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/aaditya123hi/DSA/tree/master/1539-kth-missing-positive-number) |
 ## Two Pointers
 |  |
