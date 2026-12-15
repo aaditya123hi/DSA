@@ -22,6 +22,7 @@ C++ · Python · Java · React · FastAPI · Git
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/aaditya123hi/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aaditya123hi/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0875-koko-eating-bananas](https://github.com/aaditya123hi/DSA/tree/master/0875-koko-eating-bananas) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/aaditya123hi/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -30,6 +31,7 @@ C++ · Python · Java · React · FastAPI · Git
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/aaditya123hi/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aaditya123hi/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0069-sqrtx](https://github.com/aaditya123hi/DSA/tree/master/0069-sqrtx) |
 | [0875-koko-eating-bananas](https://github.com/aaditya123hi/DSA/tree/master/0875-koko-eating-bananas) |
@@ -64,4 +66,8 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/aaditya123hi/DSA/tree/master/0069-sqrtx) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/aaditya123hi/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
