@@ -56,6 +56,7 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/aaditya123hi/DSA/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/aaditya123hi/DSA/tree/master/0013-roman-to-integer) |
 | [0415-add-strings](https://github.com/aaditya123hi/DSA/tree/master/0415-add-strings) |
 | [1021-remove-outermost-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -65,6 +66,7 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/aaditya123hi/DSA/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/aaditya123hi/DSA/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/aaditya123hi/DSA/tree/master/0069-sqrtx) |
 | [0415-add-strings](https://github.com/aaditya123hi/DSA/tree/master/0415-add-strings) |
 ## Simulation
@@ -75,6 +77,7 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/aaditya123hi/DSA/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/aaditya123hi/DSA/tree/master/0013-roman-to-integer) |
 ## Newton's Method
 |  |
 | ------- |
