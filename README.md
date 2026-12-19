@@ -55,6 +55,7 @@ C++ · Python · Java · React · FastAPI · Git
 | ------- |
 | [0012-integer-to-roman](https://github.com/aaditya123hi/DSA/tree/master/0012-integer-to-roman) |
 | [0415-add-strings](https://github.com/aaditya123hi/DSA/tree/master/0415-add-strings) |
+| [1021-remove-outermost-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aaditya123hi/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
@@ -97,4 +98,12 @@ C++ · Python · Java · React · FastAPI · Git
 | [0074-search-a-2d-matrix](https://github.com/aaditya123hi/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/aaditya123hi/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [1901-find-a-peak-element-ii](https://github.com/aaditya123hi/DSA/tree/master/1901-find-a-peak-element-ii) |
+## Stack
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1021-remove-outermost-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
