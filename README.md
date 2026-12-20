@@ -50,11 +50,13 @@ C++ · Python · Java · React · FastAPI · Git
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/aaditya123hi/DSA/tree/master/0005-longest-palindromic-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aaditya123hi/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aaditya123hi/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/aaditya123hi/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0012-integer-to-roman](https://github.com/aaditya123hi/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/aaditya123hi/DSA/tree/master/0013-roman-to-integer) |
 | [0415-add-strings](https://github.com/aaditya123hi/DSA/tree/master/0415-add-strings) |
@@ -90,6 +92,7 @@ C++ · Python · Java · React · FastAPI · Git
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/aaditya123hi/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0410-split-array-largest-sum](https://github.com/aaditya123hi/DSA/tree/master/0410-split-array-largest-sum) |
 ## Greedy
 |  |
@@ -115,4 +118,8 @@ C++ · Python · Java · React · FastAPI · Git
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/aaditya123hi/DSA/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
