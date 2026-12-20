@@ -33,6 +33,7 @@ C++ · Python · Java · React · FastAPI · Git
 | [1539-kth-missing-positive-number](https://github.com/aaditya123hi/DSA/tree/master/1539-kth-missing-positive-number) |
 | [1901-find-a-peak-element-ii](https://github.com/aaditya123hi/DSA/tree/master/1901-find-a-peak-element-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aaditya123hi/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/aaditya123hi/DSA/tree/master/2104-sum-of-subarray-ranges) |
 ## Binary Search
 |  |
 | ------- |
@@ -113,6 +114,7 @@ C++ · Python · Java · React · FastAPI · Git
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/aaditya123hi/DSA/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -122,4 +124,8 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/aaditya123hi/DSA/tree/master/0005-longest-palindromic-substring) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/aaditya123hi/DSA/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
