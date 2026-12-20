@@ -63,6 +63,7 @@ C++ · Python · Java · React · FastAPI · Git
 | [0415-add-strings](https://github.com/aaditya123hi/DSA/tree/master/0415-add-strings) |
 | [1021-remove-outermost-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/aaditya123hi/DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aaditya123hi/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aaditya123hi/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
@@ -81,6 +82,7 @@ C++ · Python · Java · React · FastAPI · Git
 | ------- |
 | [0012-integer-to-roman](https://github.com/aaditya123hi/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/aaditya123hi/DSA/tree/master/0013-roman-to-integer) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/aaditya123hi/DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Newton's Method
 |  |
 | ------- |
@@ -128,4 +130,8 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/aaditya123hi/DSA/tree/master/2104-sum-of-subarray-ranges) |
+## Counting
+|  |
+| ------- |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/aaditya123hi/DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
 <!---LeetCode Topics End-->
