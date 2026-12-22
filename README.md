@@ -67,6 +67,7 @@ C++ · Python · Java · React · FastAPI · Git
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/aaditya123hi/DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aaditya123hi/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aaditya123hi/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aaditya123hi/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
@@ -85,6 +86,7 @@ C++ · Python · Java · React · FastAPI · Git
 | [0012-integer-to-roman](https://github.com/aaditya123hi/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/aaditya123hi/DSA/tree/master/0013-roman-to-integer) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/aaditya123hi/DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aaditya123hi/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Newton's Method
 |  |
 | ------- |
@@ -103,6 +105,7 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/aaditya123hi/DSA/tree/master/0410-split-array-largest-sum) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aaditya123hi/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -138,4 +141,9 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/aaditya123hi/DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aaditya123hi/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Sorting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aaditya123hi/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
