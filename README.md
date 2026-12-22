@@ -61,6 +61,7 @@ C++ · Python · Java · React · FastAPI · Git
 | [0008-string-to-integer-atoi](https://github.com/aaditya123hi/DSA/tree/master/0008-string-to-integer-atoi) |
 | [0012-integer-to-roman](https://github.com/aaditya123hi/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/aaditya123hi/DSA/tree/master/0013-roman-to-integer) |
+| [0020-valid-parentheses](https://github.com/aaditya123hi/DSA/tree/master/0020-valid-parentheses) |
 | [0415-add-strings](https://github.com/aaditya123hi/DSA/tree/master/0415-add-strings) |
 | [1021-remove-outermost-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -115,12 +116,14 @@ C++ · Python · Java · React · FastAPI · Git
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/aaditya123hi/DSA/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/aaditya123hi/DSA/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/aaditya123hi/DSA/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Manacher
