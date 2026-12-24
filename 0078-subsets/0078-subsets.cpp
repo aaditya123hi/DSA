@@ -4,7 +4,7 @@ public:
                vector<int>& arr, int i) {
 
         if (i == arr.size()) {
-            ans.push_back({current});
+            ans.push_back(current);
             return;
         }
 
