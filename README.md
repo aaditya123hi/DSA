@@ -26,6 +26,7 @@ C++ · Python · Java · React · FastAPI · Git
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aaditya123hi/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/aaditya123hi/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/aaditya123hi/DSA/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/aaditya123hi/DSA/tree/master/0090-subsets-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/aaditya123hi/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0410-split-array-largest-sum](https://github.com/aaditya123hi/DSA/tree/master/0410-split-array-largest-sum) |
 | [0875-koko-eating-bananas](https://github.com/aaditya123hi/DSA/tree/master/0875-koko-eating-bananas) |
@@ -155,8 +156,10 @@ C++ · Python · Java · React · FastAPI · Git
 | ------- |
 | [0022-generate-parentheses](https://github.com/aaditya123hi/DSA/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/aaditya123hi/DSA/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/aaditya123hi/DSA/tree/master/0090-subsets-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/aaditya123hi/DSA/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/aaditya123hi/DSA/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
