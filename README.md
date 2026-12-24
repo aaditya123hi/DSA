@@ -62,6 +62,7 @@ C++ · Python · Java · React · FastAPI · Git
 | [0012-integer-to-roman](https://github.com/aaditya123hi/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/aaditya123hi/DSA/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/aaditya123hi/DSA/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/aaditya123hi/DSA/tree/master/0022-generate-parentheses) |
 | [0415-add-strings](https://github.com/aaditya123hi/DSA/tree/master/0415-add-strings) |
 | [1021-remove-outermost-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -100,6 +101,7 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/aaditya123hi/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/aaditya123hi/DSA/tree/master/0022-generate-parentheses) |
 | [0410-split-array-largest-sum](https://github.com/aaditya123hi/DSA/tree/master/0410-split-array-largest-sum) |
 ## Greedy
 |  |
@@ -127,6 +129,7 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/aaditya123hi/DSA/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/aaditya123hi/DSA/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Manacher
@@ -146,4 +149,8 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aaditya123hi/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/aaditya123hi/DSA/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
