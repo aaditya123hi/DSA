@@ -36,6 +36,7 @@ C++ · Python · Java · React · FastAPI · Git
 | [1901-find-a-peak-element-ii](https://github.com/aaditya123hi/DSA/tree/master/1901-find-a-peak-element-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aaditya123hi/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/aaditya123hi/DSA/tree/master/2104-sum-of-subarray-ranges) |
+| [3842-toggle-light-bulbs](https://github.com/aaditya123hi/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -83,6 +84,7 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/aaditya123hi/DSA/tree/master/0415-add-strings) |
+| [3842-toggle-light-bulbs](https://github.com/aaditya123hi/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -90,6 +92,7 @@ C++ · Python · Java · React · FastAPI · Git
 | [0013-roman-to-integer](https://github.com/aaditya123hi/DSA/tree/master/0013-roman-to-integer) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/aaditya123hi/DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aaditya123hi/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/aaditya123hi/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Newton's Method
 |  |
 | ------- |
@@ -151,6 +154,7 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aaditya123hi/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/aaditya123hi/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
