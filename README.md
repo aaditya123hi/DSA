@@ -74,6 +74,7 @@ C++ · Python · Java · React · FastAPI · Git
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aaditya123hi/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aaditya123hi/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aaditya123hi/DSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/aaditya123hi/DSA/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -81,11 +82,13 @@ C++ · Python · Java · React · FastAPI · Git
 | [0013-roman-to-integer](https://github.com/aaditya123hi/DSA/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/aaditya123hi/DSA/tree/master/0069-sqrtx) |
 | [0415-add-strings](https://github.com/aaditya123hi/DSA/tree/master/0415-add-strings) |
+| [3894-traffic-signal-color](https://github.com/aaditya123hi/DSA/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/aaditya123hi/DSA/tree/master/0415-add-strings) |
 | [3842-toggle-light-bulbs](https://github.com/aaditya123hi/DSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/aaditya123hi/DSA/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
