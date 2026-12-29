@@ -70,6 +70,7 @@ C++ · Python · Java · React · FastAPI · Git
 | [0017-letter-combinations-of-a-phone-number](https://github.com/aaditya123hi/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/aaditya123hi/DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/aaditya123hi/DSA/tree/master/0022-generate-parentheses) |
+| [0131-palindrome-partitioning](https://github.com/aaditya123hi/DSA/tree/master/0131-palindrome-partitioning) |
 | [0415-add-strings](https://github.com/aaditya123hi/DSA/tree/master/0415-add-strings) |
 | [1021-remove-outermost-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aaditya123hi/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -115,6 +116,7 @@ C++ · Python · Java · React · FastAPI · Git
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/aaditya123hi/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/aaditya123hi/DSA/tree/master/0022-generate-parentheses) |
+| [0131-palindrome-partitioning](https://github.com/aaditya123hi/DSA/tree/master/0131-palindrome-partitioning) |
 | [0410-split-array-largest-sum](https://github.com/aaditya123hi/DSA/tree/master/0410-split-array-largest-sum) |
 ## Greedy
 |  |
@@ -172,6 +174,7 @@ C++ · Python · Java · React · FastAPI · Git
 | [0040-combination-sum-ii](https://github.com/aaditya123hi/DSA/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/aaditya123hi/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/aaditya123hi/DSA/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/aaditya123hi/DSA/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/aaditya123hi/DSA/tree/master/0216-combination-sum-iii) |
 ## Bit Manipulation
 |  |
