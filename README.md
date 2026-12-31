@@ -189,4 +189,8 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [0079-word-search](https://github.com/aaditya123hi/DSA/tree/master/0079-word-search) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/aaditya123hi/DSA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
