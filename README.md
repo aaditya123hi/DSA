@@ -26,6 +26,7 @@ C++ · Python · Java · React · FastAPI · Git
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aaditya123hi/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0039-combination-sum](https://github.com/aaditya123hi/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/aaditya123hi/DSA/tree/master/0040-combination-sum-ii) |
+| [0051-n-queens](https://github.com/aaditya123hi/DSA/tree/master/0051-n-queens) |
 | [0074-search-a-2d-matrix](https://github.com/aaditya123hi/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/aaditya123hi/DSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/aaditya123hi/DSA/tree/master/0079-word-search) |
@@ -176,6 +177,7 @@ C++ · Python · Java · React · FastAPI · Git
 | [0022-generate-parentheses](https://github.com/aaditya123hi/DSA/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/aaditya123hi/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/aaditya123hi/DSA/tree/master/0040-combination-sum-ii) |
+| [0051-n-queens](https://github.com/aaditya123hi/DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/aaditya123hi/DSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/aaditya123hi/DSA/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/aaditya123hi/DSA/tree/master/0090-subsets-ii) |
@@ -198,4 +200,8 @@ C++ · Python · Java · React · FastAPI · Git
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/aaditya123hi/DSA/tree/master/0278-first-bad-version) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/aaditya123hi/DSA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
